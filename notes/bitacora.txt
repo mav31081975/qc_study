@@ -1,0 +1,4 @@
+Fecha: Mon Feb  9 02:38:23 -03 2026
+Objetivo: iniciar entorno
+Hecho: cree estructura qc_study + bitacora
+Hecho: cree y active venv (.venv) + actualice pip
